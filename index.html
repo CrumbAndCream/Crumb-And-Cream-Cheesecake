@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crumb &amp; Cream - Cheesecake</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER & NAVIGASI -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#beranda" class="logo">Crumb<span>&amp;Cream</span></a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="nav-menu" class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                    <li><a href="#tentang-kami" class="nav-link">Tentang Kami</a></li>
+                    <li><a href="#varian" class="nav-link">Varian Menu</a></li>
+                    <li><a href="#pesan" class="nav-link">Pesan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+        <div class="container hero-content">
+            <h1>Cheesecake Lembut untuk Setiap Momen</h1>
+            <p>Dipanggang segar dengan keju krim pilihan, tekstur lembut, dan rasa yang pas untuk menemani hari Anda.</p>
+            <a href="#varian" class="btn-primary nav-link">Lihat Varian Menu</a>
+        </div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section id="tentang-kami" class="section about-section">
+        <div class="container about-box">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=80" alt="Cheesecake buatan tangan" class="about-img">
+            <div class="about-text">
+                <span class="badge">Tentang Kami</span>
+                <h2>Resep Rumahan yang Diracik Penuh Perhatian</h2>
+                <p>Kami membuat cheesecake dengan fokus pada keseimbangan tekstur yang lembut, rasa keju yang gurih, dan tingkat kemanisan yang ringan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VARIAN MENU (GAMBAR LANGSUNG DI HTML) -->
+    <section id="varian" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Varian Menu</span>
+                <h2>Pilihan Cheesecake Favorit</h2>
+            </div>
+
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJHnTlFF4IkolXHER4tfujx8LMfB04RKQgrUGYHEFY5r-HSORgpqQF-o&s=10" alt="Classic Baked Cheesecake" class="menu-img">
+                    <div class="menu-body">
+                        <h3>Classic Baked Cheesecake</h3>
+                        <p>Padat lembut dengan aroma vanila dan rasa keju krim klasik.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/63437ceaaca08392d64a4f54abcbe225/Derivates/d34ad6dd998b08781eb1b5cebdb014f3673fcf81.jpg" alt="Burnt Basque Cheesecake" class="menu-img">
+                    <div class="menu-body">
+                        <h3>Burnt Basque Cheesecake</h3>
+                        <p>Permukaan karamel tipis dengan bagian tengah yang lumer.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-PK3gQFZ68dW0u3PYpuQAV8TOeGG6vo8fLppbMNnesg&s=10" alt="Berry Topping Cheesecake" class="menu-img">
+                    <div class="menu-body">
+                        <h3>Strawberry Compote Cheesecake</h3>
+                        <p>Dipadukan dengan buah beri segar yang memberi rasa asam manis.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PESAN -->
+    <section id="pesan" class="section order-section">
+        <div class="container order-box">
+            <span class="badge">Pemesanan</span>
+            <h2>Siap Dipesan untuk Acara Spesial</h2>
+            <p>Tersedia pilihan loyang utuh maupun potongan untuk kumpul keluarga dan hadiah.</p>
+            <a href="#beranda" class="btn-primary nav-link">Kembali ke Atas</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
