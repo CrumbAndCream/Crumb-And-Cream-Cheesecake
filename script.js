@@ -1,21 +1,3 @@
-const NOMOR_WA ="6285786303570";
-const PESAN_DEFAULT = "Halo Crumb & Cream, saya mau tanya/pesan cheesecake.";
-
-function formatRupiah(angka) {
-  return "Rp " + Number(angka).toLocaleString("id-ID");
-}
-
-function bersihkanNomor(nomor) {
-  return String(nomor).replace(/\D/g, "");
-}
-
-function bukaWhatsApp(pesanKustom) {
-  const nomorBersih = bersihkanNomor(NOMOR_WA);
-  const teks = encodeURIComponent(pesanKustom || PESAN_DEFAULT);
-  const url = `https://wa.me/${nomorBersih}?text=${teks}`;
-  window.open(url, "_blank", "noopener,noreferrer");
-}
-
  document.addEventListener("DOMContentLoaded", function () {
     const header = document.getElementById("header");
     const menuToggle = document.getElementById("menu-toggle");
