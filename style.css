@@ -324,3 +324,135 @@ header.scrolled {
         grid-template-columns: 1fr;
     }
 }
+
+.aksi-beli {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed #e2d6cc;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.qty-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-qty {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #d6c7bc;
+    background-color: #fdfbf8;
+    color: #44352c;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+} 
+
+.btn-qty:hover {
+    background-color: #efe6de;
+}
+
+.qty-value {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 600;
+    color: #44352c;
+}
+
+.subtotal-teks {
+    font-size: 0.92;
+    color: #5a483e;
+    margin: 0;
+}
+
+.btn-beli {
+    width: 100%;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #25d366;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: backround-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-beli:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-1px);
+}
+
+.wa-flooting {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background-color: #25d366;
+    color: #ffffff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(68, 53, 44, 0.22);
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.25 ease, box-shadow 0.25s ease;
+}
+
+.wa-flooting:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 16px rgba(68, 53, 44, 0.28);
+}
+
+.wa-tooltip {
+    position: fixed;
+    bottom: 37px;
+    right: 92px;
+    background-color: #44352c;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+    z-index: 1000;
+}
+
+.wa-flooting:hover + .wa-tooltip {
+    opacity: 1;
+}
+
+.wa-icon {
+    width: 26px;
+    height: 26px;
+    fill: currentColor;
+}
+
+/* === TOMBOL CHAT WHATSAPP === */
+.btn-wa-chat {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background-color: #25d366;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-wa-chat:hover {
+  background-color: #1ebe5d;
+  transform: translateY(-1px);
+}

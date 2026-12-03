@@ -43,7 +43,7 @@
     <!-- TENTANG KAMI -->
     <section id="tentang-kami" class="section about-section">
         <div class="container about-box">
-            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=80" alt="Cheesecake buatan tangan" class="about-img">
+            <img src="https://www.jocooks.com/wp-content/uploads/2022/10/cheesecake-hero-shot.jpg" alt="Cheesecake buatan tangan" class="about-img">
             <div class="about-text">
                 <span class="badge">Tentang Kami</span>
                 <h2>Resep Rumahan yang Diracik Penuh Perhatian</h2>
@@ -60,28 +60,55 @@
                 <h2>Pilihan Cheesecake Favorit</h2>
             </div>
 
-            <div class="menu-grid">
+            <div class="menu-grid" data-nama="New York Cheesecake" data-harga="30.000">
                 <article class="menu-card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJHnTlFF4IkolXHER4tfujx8LMfB04RKQgrUGYHEFY5r-HSORgpqQF-o&s=10" alt="Classic Baked Cheesecake" class="menu-img">
+                    <img src="https://www.biggerbolderbaking.com/wp-content/uploads/2020/10/Baked-Cheesecake-Thumbnail2-scaled.jpg" alt="New York Cheesecake" class="menu-img">
                     <div class="menu-body">
-                        <h3>Classic Baked Cheesecake</h3>
-                        <p>Padat lembut dengan aroma vanila dan rasa keju krim klasik.</p>
+                        <h3>New York Cheesecake</h3>
+                        <p>Cheesecake khas New York yang creamy, padat, dan lembut dengan saus buah dan irisan stroberi dan rasbarry di atasnya.</p>
+                    </div>
+                    <div class="aksi-beli">
+                        <div class="qty-control">
+                            <button type="button" class="btn-qty minus" aria-label="kurangi jumlah">-</button>
+                            <span class="qty-value">1</span>
+                            <button type="button" class="btn-qty plus" aria-label="Tambah jumlah">+</button>
+                        </div>
+                        <p class="subtotal-teks">Subtotal: <strong class="Subtotal-niai">Rp 30.000</strong></p>
+                        <button type="button" class="btn-beli">Beli Sekarang</button>
                     </div>
                 </article>
 
-                <article class="menu-card">
+                <article class="menu-card" data-nama="Burnt Basque Cheesecake" data-harga="25.000">
                     <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/63437ceaaca08392d64a4f54abcbe225/Derivates/d34ad6dd998b08781eb1b5cebdb014f3673fcf81.jpg" alt="Burnt Basque Cheesecake" class="menu-img">
                     <div class="menu-body">
                         <h3>Burnt Basque Cheesecake</h3>
-                        <p>Permukaan karamel tipis dengan bagian tengah yang lumer.</p>
+                        <p>ciri khasnya berwarna kecokelatan gelap di bagian atas, tanpa crust, dengan bagian tengah yang lembut.</p>
+                    </div>
+                    <div class="aksi-beli">
+                        <div class="qty-control">
+                            <button type="button" class="btn-qty minus" aria-label="kurangi jumlah">-</button>
+                            <span class="qty-value">1</span>
+                            <button type="button" class="btn-qty plus" aria-label="Tambah jumlah">+</button>
+                        </div>
+                        <p class="subtotal-teks">Subtotal: <strong class="Subtotal-niai">Rp 25.000</strong></p>
+                        <button type="button" class="btn-beli">Beli Sekarang</button>
                     </div>
                 </article>
 
-                <article class="menu-card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-PK3gQFZ68dW0u3PYpuQAV8TOeGG6vo8fLppbMNnesg&s=10" alt="Berry Topping Cheesecake" class="menu-img">
+                <article class="menu-card" data-nama="Berry Bliss Cheesecake" data-harga="35.000">
+                    <img src="https://ginsbergs.com/wp-content/uploads/2021/07/Berry-Bliss-NoBake-Cheesecake_600x450.jpg" alt="Berry Bliss Cheesecake" class="menu-img">
                     <div class="menu-body">
-                        <h3>Strawberry Compote Cheesecake</h3>
-                        <p>Dipadukan dengan buah beri segar yang memberi rasa asam manis.</p>
+                        <h3>Berry Bliss Cheesecake</h3>
+                        <p>Dipadukan dengan buah beri segar yang memberi rasa asam manis di dalam adonan cheesecake nya maupun diluar.</p>
+                    </div>
+                    <div class="aksi-beli">
+                        <div class="qty-control">
+                            <button type="button" class="btn-qty minus" aria-label="kurangi jumlah">-</button>
+                            <span class="qty-value">1</span>
+                            <button type="button" class="btn-qty plus" aria-label="Tambah jumlah">+</button>
+                        </div>
+                        <p class="subtotal-teks">Subtotal: <strong class="Subtotal-niai">Rp 35.000</strong></p>
+                        <button type="button" class="btn-beli">Beli Sekarang</button>
                     </div>
                 </article>
             </div>
@@ -95,8 +122,27 @@
             <h2>Siap Dipesan untuk Acara Spesial</h2>
             <p>Tersedia pilihan loyang utuh maupun potongan untuk kumpul keluarga dan hadiah.</p>
             <a href="#beranda" class="btn-primary nav-link">Kembali ke Atas</a>
+            <button
+            type="button"
+            class="btn-wa-chat wa-trigger"
+            data-pesan="Hallo Crumb & Cream, saya mau tanya/pesan cheesecake"
+            >
+            Chat WhatsApp
+        </button>
         </div>
     </section>
+
+    <button
+  type="button"
+  class="wa-floating wa-trigger"
+  aria-label="Chat WhatsApp"
+  data-pesan="Halo Crumb & Cream, saya mau tanya/pesan cheesecake."
+>
+  <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.332.995.844.844l3.032-.892A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+  </svg>
+</button>
+<span class="wa-tooltip">Chat dengan Kami</span>
 
     <script src="script.js"></script>
 </body>
